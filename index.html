@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal Portfolio Website of Priyank Menapara - Computer Engineering Student, Web Developer, and Frontend Enthusiast.">
+    <title>Priyank Menapara | Personal Portfolio</title>
+    
+    <!-- Google Fonts - Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome CDN for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- External Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         1. HEADER / NAVIGATION BAR
+    =========================================== -->
+    <header class="header">
+        <div class="container nav-container">
+            <!-- Brand Logo -->
+            <a href="#home" class="logo">
+                <span class="logo-name">Priyank</span><span class="logo-accent">.Menapara</span>
+            </a>
+
+            <!-- Mobile Navigation Toggle (Pure HTML/CSS Checkbox Hack) -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger-btn" aria-label="Toggle navigation menu">
+                <i class="fa-solid fa-bars open-icon"></i>
+                <i class="fa-solid fa-xmark close-icon"></i>
+            </label>
+
+            <!-- Navigation Links -->
+            <nav class="navbar">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#resume" class="nav-link">Resume</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT AREA -->
+    <main>
+
+        <!-- ==========================================
+             2. HERO SECTION
+        =========================================== -->
+        <section id="home" class="hero-section">
+            <div class="container hero-container">
+                <!-- Hero Left Content -->
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-code"></i> Welcome to my portfolio
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="highlight-text">Priyank Menapara</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        Computer Engineering Student | Web Developer | Frontend Enthusiast
+                    </h2>
+                    <p class="hero-description">
+                        Passionate about crafting pixel-perfect, responsive web interfaces and digital experiences. Eager to solve complex real-world problems using modern front-end technologies.
+                    </p>
+                    
+                    <!-- Hero Action Buttons -->
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fa-solid fa-briefcase"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <i class="fa-solid fa-paper-plane"></i> Contact Me
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Right Image -->
+                <div class="hero-image-wrapper">
+                    <div class="image-frame">
+                        <img src="images/profile.jpg" alt="Priyank Menapara Profile Photo" class="hero-img">
+                    </div>
+                    <div class="hero-floating-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <h4>Computer Engineering</h4>
+                            <p>Student Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             3. ABOUT SECTION
+        =========================================== -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get To Know Me</span>
+                    <h2 class="section-title">About Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="about-container">
+                    <!-- About Image Side -->
+                    <div class="about-image-wrapper">
+                        <img src="images/profile.jpg" alt="Priyank Menapara" class="about-img">
+                        <div class="about-experience-badge">
+                            <span class="badge-number">100%</span>
+                            <span class="badge-text">Dedicated Learner</span>
+                        </div>
+                    </div>
+
+                    <!-- About Paragraph Content -->
+                    <div class="about-content">
+                        <h3 class="about-heading">Passionate Computer Engineering Student & Web Developer</h3>
+                        <p class="about-paragraph">
+                            I am a Computer Engineering student passionate about Web Development. I enjoy building responsive websites using HTML, CSS, and JavaScript. I continuously improve my skills by working on projects and internships. My goal is to become a professional Full Stack Developer.
+                        </p>
+
+                        <!-- Key Highlights Cards -->
+                        <div class="about-highlights">
+                            <div class="highlight-card">
+                                <i class="fa-solid fa-laptop-code highlight-icon"></i>
+                                <div class="highlight-info">
+                                    <h4>Web Development</h4>
+                                    <p>Responsive & Interactive UI</p>
+                                </div>
+                            </div>
+                            <div class="highlight-card">
+                                <i class="fa-solid fa-lightbulb highlight-icon"></i>
+                                <div class="highlight-info">
+                                    <h4>Problem Solver</h4>
+                                    <p>Logical & Algorithmic</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fa-solid fa-envelope"></i> Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             4. SKILLS SECTION
+        =========================================== -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Expertise</span>
+                    <h2 class="section-title">Skills & Abilities</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fa-solid fa-code"></i> Technical Skills
+                    </h3>
+                    <div class="skills-grid">
+                        <div class="skill-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-brands fa-html5 skill-icon html-icon"></i>
+                            </div>
+                            <h4 class="skill-name">HTML5</h4>
+                            <p class="skill-desc">Semantic Markup & Structure</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-brands fa-css3-alt skill-icon css-icon"></i>
+                            </div>
+                            <h4 class="skill-name">CSS3</h4>
+                            <p class="skill-desc">Flexbox, Animations & Styling</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-brands fa-js skill-icon js-icon"></i>
+                            </div>
+                            <h4 class="skill-name">JavaScript</h4>
+                            <p class="skill-desc">Dynamic Interactivity & Logic</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-brands fa-python skill-icon python-icon"></i>
+                            </div>
+                            <h4 class="skill-name">Python</h4>
+                            <p class="skill-desc">Programming & Scripting</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-brands fa-git-alt skill-icon git-icon"></i>
+                            </div>
+                            <h4 class="skill-name">Git</h4>
+                            <p class="skill-desc">Version Control System</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-brands fa-github skill-icon github-icon"></i>
+                            </div>
+                            <h4 class="skill-name">GitHub</h4>
+                            <p class="skill-desc">Code Collaboration & Hosting</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-solid fa-code-compare skill-icon vscode-icon"></i>
+                            </div>
+                            <h4 class="skill-name">VS Code</h4>
+                            <p class="skill-desc">IDE & Development Tools</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-solid fa-mobile-screen-button skill-icon responsive-icon"></i>
+                            </div>
+                            <h4 class="skill-name">Responsive Design</h4>
+                            <p class="skill-desc">Mobile-First Layouts</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skills-category soft-skills-category">
+                    <h3 class="skills-category-title">
+                        <i class="fa-solid fa-brain"></i> Soft Skills
+                    </h3>
+                    <div class="skills-grid soft-skills-grid">
+                        <div class="skill-card soft-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-solid fa-puzzle-piece skill-icon"></i>
+                            </div>
+                            <h4 class="skill-name">Problem Solving</h4>
+                            <p class="skill-desc">Analytical thinking & debugging</p>
+                        </div>
+
+                        <div class="skill-card soft-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-solid fa-comments skill-icon"></i>
+                            </div>
+                            <h4 class="skill-name">Communication</h4>
+                            <p class="skill-desc">Clear verbal & written exchange</p>
+                        </div>
+
+                        <div class="skill-card soft-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-solid fa-people-group skill-icon"></i>
+                            </div>
+                            <h4 class="skill-name">Teamwork</h4>
+                            <p class="skill-desc">Collaborative mindset & spirit</p>
+                        </div>
+
+                        <div class="skill-card soft-card">
+                            <div class="skill-icon-wrapper">
+                                <i class="fa-solid fa-bolt skill-icon"></i>
+                            </div>
+                            <h4 class="skill-name">Quick Learner</h4>
+                            <p class="skill-desc">Fast adaptation to technology</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             5. PROJECTS SECTION
+        =========================================== -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Recent Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project Card 1 -->
+                    <article class="project-card">
+                        <div class="project-image-container">
+                            <img src="images/project1.jpg" alt="Personal Portfolio Website Project" class="project-img">
+                            <div class="project-overlay">
+                                <span class="project-tag">HTML5 & CSS3</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Personal Portfolio Website</h3>
+                            <p class="project-description">
+                                Designed and developed a fully responsive portfolio website using HTML and CSS.
+                            </p>
+                            <div class="project-footer">
+                                <a href="#home" class="btn btn-card">
+                                    View Project <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 2 -->
+                    <article class="project-card">
+                        <div class="project-image-container">
+                            <img src="images/project2.jpg" alt="Landing Page Project" class="project-img">
+                            <div class="project-overlay">
+                                <span class="project-tag">Frontend UI</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Landing Page</h3>
+                            <p class="project-description">
+                                Created a modern landing page with responsive layout and attractive UI using HTML and CSS.
+                            </p>
+                            <div class="project-footer">
+                                <a href="#projects" class="btn btn-card">
+                                    View Project <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project Card 3 -->
+                    <article class="project-card">
+                        <div class="project-image-container">
+                            <img src="images/project3.jpg" alt="Calculator Project" class="project-img">
+                            <div class="project-overlay">
+                                <span class="project-tag">UI Design</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Calculator</h3>
+                            <p class="project-description">
+                                Designed a responsive calculator interface using HTML and CSS.
+                            </p>
+                            <div class="project-footer">
+                                <a href="#projects" class="btn btn-card">
+                                    View Project <i class="fa-solid fa-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             6. RESUME SECTION
+        =========================================== -->
+        <section id="resume" class="resume-section">
+            <div class="container">
+                <div class="resume-box">
+                    <div class="resume-icon-circle">
+                        <i class="fa-solid fa-file-pdf"></i>
+                    </div>
+                    <div class="section-header resume-header">
+                        <span class="section-subtitle">Curriculum Vitae</span>
+                        <h2 class="section-title">My Resume</h2>
+                    </div>
+                    <p class="resume-text">
+                        Download my complete resume to review my education, technical proficiencies, project achievements, and personal background.
+                    </p>
+                    <a href="resume.pdf" download="Priyank_Menapara_Resume.pdf" class="btn btn-download">
+                        <i class="fa-solid fa-download"></i> Download Resume
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             7. CONTACT SECTION
+        =========================================== -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Let's Connect</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-divider"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <!-- Contact Information Cards -->
+                    <div class="contact-cards-container">
+                        <!-- Email Card -->
+                        <div class="contact-card">
+                            <div class="contact-icon-box">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Email Me</h3>
+                                <a href="mailto:priyankmenapara44@gmail.com" class="contact-link">priyankmenapara44@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Phone Card -->
+                        <div class="contact-card">
+                            <div class="contact-icon-box">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Call Me</h3>
+                                <a href="tel:+918200207028" class="contact-link">+91 8200207028</a>
+                            </div>
+                        </div>
+
+                        <!-- Location Card -->
+                        <div class="contact-card">
+                            <div class="contact-icon-box">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3>Location</h3>
+                                <p class="contact-text">Rajkot, Gujarat, India</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form Container (Pure HTML Presentation) -->
+                    <div class="contact-form-container">
+                        <h3 class="form-title">Send A Message</h3>
+                        <form class="contact-form" action="#" method="POST" onsubmit="return false;">
+                            <div class="form-group">
+                                <label for="user-name">Your Name</label>
+                                <input type="text" id="user-name" name="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="user-email">Your Email</label>
+                                <input type="email" id="user-email" name="email" placeholder="Enter your email address" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="user-message">Message</label>
+                                <textarea id="user-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fa-solid fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         8. FOOTER SECTION
+    =========================================== -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <!-- Footer Left Copyright -->
+            <div class="footer-copyright">
+                <p>&copy; 2026 Priyank Menapara. All Rights Reserved.</p>
+            </div>
+
+            <!-- Footer Right Social Media Links -->
+            <div class="footer-socials">
+                <a href="https://github.com/priyankmenapara44-dev" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/priyank-menapara-74b514319?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://www.instagram.com/priyank_2296?utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
